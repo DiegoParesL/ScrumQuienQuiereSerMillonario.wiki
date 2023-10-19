@@ -1,0 +1,1 @@
+# Paletes de colors
