@@ -1,4 +1,4 @@
-
+# Wireframes
    Aquí podem veure l'esquema que tindrà la pàgina
 > La pàgina principal ens mostra el nom del joc, tres botons a la part superior dreta per escollir l'idioma, un botó **Jugar** que en fer clic sobre d'aquest s'iniciarà la partida automàticament juntament amb el botó **Hall of Fame** que ens mostra els rècords.
 
@@ -13,7 +13,7 @@ Un cop passes el primer nivell de dificultat (3 preguntes) es visualitzen dos bo
 
 ![image](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/0202b3a0-f940-471a-ae3f-dd725599e347)
 
-> En fallar una pregunta automàticament es visualitza la pantalla següent que ens diu que hem perdut i únicament podrem fer clic al botó Inici per ornar a la pàgina inicial.
+> En fallar una pregunta automàticament es visualitza la pantalla següent que ens diu que hem perdut i únicament podrem fer clic al botó **Inici **per ornar a la pàgina inicial.
 
 ![image](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/ae95f54f-368d-4cf1-9578-c5fc605ebb9b)
 
