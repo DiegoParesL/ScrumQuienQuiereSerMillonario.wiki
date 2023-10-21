@@ -1,2 +1,5 @@
-![DIAGRAMA-FLUX](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/33bcc60f-a808-4b86-953a-a731dea06117)
-![DIAGRAMA-FLUX](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/3009967c-a55e-43be-9c8e-44c7838f0c6f)
+# Diagrama de Flux
+
+> En el següent diagrama de flux mostrem el procés i els diferents elements del joc que hem desenvolupat
+
+![DIAGRAMA-FLUX-PROJ](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/c3cfec5f-7091-465e-bf77-8d36e568bc84)
