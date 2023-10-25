@@ -13,4 +13,4 @@ Un cop passes el primer nivell de dificultat (3 preguntes) es visualitzen dos bo
 ![image](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/8f79cfe1-7c7b-4d1f-a348-00a01fa28389)
 > En fallar una pregunta automàticament es visualitza la pantalla següent que ens diu que hem perdut i únicament podrem fer clic al botó **Inici** per ornar a la pàgina inicial.
 
-![image](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/6ac0292b-ea40-4725-a2fb-2b23196b4091)
+![image](https://github.com/DiegoParesL/ScrumQuienQuiereSerMillonario/assets/95907269/901bd84f-8d0d-45c6-971a-8df049ec63f9)
